@@ -2,7 +2,7 @@
 
 # 🚀 Ans Shahid — Developer Portfolio
 
-**Python Developer · Full-Stack Web Developer · Computer Vision Enthusiast**
+**Full-Stack Engineer · Next.js & MERN · Python & Applied AI**
 
 [![Live Demo](https://img.shields.io/badge/🔗_Live_Demo-Visit_Site-7c3aed?style=for-the-badge)](https://ans108.github.io/ansshahid_portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-ans108-181717?style=for-the-badge&logo=github)](https://github.com/ans108)
@@ -16,41 +16,45 @@
 
 ## 👋 About Me
 
-ADP Computer Science graduate from **Lahore Leads University** passionate about **Python**, **Computer Vision**, and **Web Development**. I turn ideas into practical applications through code, creativity, and continuous learning.
+Full-Stack Software Engineer and **ADP Computer Science** graduate (**LLU Lahore**) focused on shipping reliable, production-grade web applications and applied AI systems. Most recently, I architected and launched **PakPrice** — a live multi-store price comparison platform indexing **56,135+ products** and **60,390+ offers** across 5 Pakistani retailers — alongside **QuickBite**, an end-to-end MERN food ordering platform with real-time order tracking and an integrated helper chatbot.
 
-Currently open to **internship** and **entry-level** opportunities in Python Development, Computer Vision, Full-Stack Web Development, or AI/ML — remote or on-site in Lahore.
+My foundation spans modern **JavaScript/TypeScript** ecosystems (`Next.js 15`, `React 19`, `Node.js`, `PostgreSQL`, `MongoDB`, `Redis`) and **Python-based Computer Vision** (`OpenCV`, `LBPH`, `Flask`, `SQLite`), backed by **3+ years** of disciplined operational experience in data management and client-facing roles.
+
+Currently open to **junior developer**, **entry-level software engineering**, and **internship** roles — remote worldwide or on-site in Lahore.
 
 ---
 
 ## ✨ Portfolio Features
 
-- 🎨 **Modern Dark Theme** — Glassmorphism navbar with purple accent gradients
-- ⚡ **Animated Hero Section** — Typing animation & morphing profile frame
-- 📋 **About Section** — Education, experience & achievement cards with hover effects
-- 📊 **Skills Section** — Categorized skill progress bars with scroll-triggered animations
-- 💼 **Projects Showcase** — Interactive project cards with tech tags & live demo links
-- 🤖 **AI Chat Assistant** — Built-in RAG-powered chatbot trained on my real CV
-- 📱 **Fully Responsive** — Mobile-first design across all screen sizes
-- 🔄 **Smooth Animations** — Scroll-triggered fade-in effects throughout
+- 🎨 **Modern Dark Theme** — Glassmorphism navbar, purple accent gradients, and `Syne` + `Space Grotesk` typography
+- ⚡ **Animated Hero Section** — Typing animation, morphing profile frame, and live stats (`6+` Projects · `3+` Years Exp. · `18+` Skills)
+- 📋 **About Section** — Production-focused bio, Education & Work Experience cards, Achievements, and target roles
+- 📊 **Skills Section** — 6 categorized skill cards (25 skills) with scroll-triggered progress bars
+- 💼 **2×2 Featured Projects Grid** — Flagship live production apps and open-source work with a **View More Projects on GitHub** CTA
+- 🤖 **Ans · AI Assistant** — Built-in RAG-powered chatbot grounded in my real CV and live projects (PakPrice, QuickBite, stack & experience), featuring typo/fuzzy matching, animated typewriter placeholders, and a zero-jump floating autocomplete bar
+- 📱 **Fully Responsive & Polished** — Mobile-first design, accessible hamburger menu, navbar scroll-offset spacing, and smooth scroll-triggered animations
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
-`Python 3.x` · `C / C++ (OOP)` · `JavaScript (ES6+)` · `HTML5` · `CSS3`
+### 💻 Programming Languages
+`HTML5 & CSS3` · `JavaScript (ES6+)` · `TypeScript` · `Python 3.x` · `C / C++ (OOP)`
 
-### Web Technologies
-`Flask` · `REST APIs & JSON` · `WordPress` · `React (Basics)` · `Node.js`
+### 🎨 Frontend & UI
+`Next.js 15 (App Router)` · `React 19 & Vite` · `Tailwind CSS` · `Responsive Design & Technical SEO`
 
-### Computer Vision & AI
-`OpenCV (cv2)` · `LBPH Face Recognition` · `Haar Cascade Detection` · `NumPy` · `Image Processing`
+### ⚙️ Backend & APIs
+`Node.js & Express.js` · `REST APIs, JWT & Supabase Auth` · `Web Scraping (Cheerio & Playwright)` · `Flask (Python)`
 
-### Databases
-`SQLite` · `MySQL` · `Microsoft Excel (Advanced)`
+### 🗄️ Databases & Caching
+`PostgreSQL (Supabase)` · `MongoDB Atlas` · `Upstash Redis (Caching & Rate Limit)` · `SQLite, MySQL & Excel`
 
-### Dev Tools
-`Git & GitHub` · `VS Code` · `GitHub Pages` · `Postman`
+### 👁️ Computer Vision & AI
+`Gemini API & LLM Integration` · `OpenCV (cv2) & LBPH Recognition` · `NumPy & Image Processing` · `AI-Assisted Engineering & Chatbots`
+
+### 🚀 Cloud, DevOps & Tools
+`Vercel Serverless Deployment` · `Git, GitHub & GitHub Actions (CI/CD)` · `Google Search Console & Analytics` · `Postman, Resend Email & VS Code`
 
 ---
 
@@ -58,35 +62,41 @@ Currently open to **internship** and **entry-level** opportunities in Python Dev
 
 | # | Project | Tech Stack | Links |
 |---|---------|------------|-------|
-| 01 | **Smart Attendance System** — Automated attendance using Haar Cascade face detection & LBPH recognition. Flask web dashboard with live camera, CSV export & SQLite DB. | Python · OpenCV · Flask · SQLite | [GitHub](https://github.com/ans108/Smart-Attendance-System) |
-| 02 | **Real-Time Weather App** — Live weather data via OpenWeatherMap REST API. Async Fetch API, dynamic conditional UI, deployed on GitHub Pages. | HTML5 · CSS3 · JavaScript · REST API | [Live Demo](https://ans108.github.io/weather/) · [GitHub](https://github.com/ans108/weather) |
-| 03 | **ATM Management System** — Console-based ATM simulation with OOP: encapsulation, abstraction, secure PIN verification & transaction history. | C++ · OOP · File Handling · DSA | [GitHub](https://github.com/ans108/ATM-Management-System-C-OOP-) |
+| 01 | **PakPrice** — Production multi-store price comparison platform tracking **56,135+ products** and **60,390+ live offers** across 5 Pakistani retailers (PriceOye, Telemart, Shophive, Naheed, Al-Fatah). Weighted PostgreSQL search, Upstash Redis caching & distributed rate limiting, nightly GitHub Actions scraping + Gemini Flash AI entity resolution, and price drop alerts. | Next.js 15 · TypeScript · Express · Supabase PostgreSQL · Upstash Redis · Tailwind CSS · Gemini AI · GitHub Actions | [Live App](https://pakprice.vercel.app) |
+| 02 | **QuickBite** — End-to-end MERN food ordering web app deployed on Vercel featuring a 33-item menu, JWT auth, cart, promo vouchers (`QUICK20`, `WELCOME200`), Leaflet mobile GPS location picker, live 5-stage order tracking, floating QuickBite Helper chatbot, and protected Admin dashboard. | React · Vite · Node.js · Express · MongoDB Atlas · Tailwind CSS · JWT Auth · Leaflet | [Live App](https://quickbite-client-omega.vercel.app) |
+| 03 | **Smart Attendance System** — Automated attendance management using Haar Cascade face detection & LBPH recognition. Flask web dashboard with live camera integration, filterable logs, CSV export, and SQLite database. | Python · OpenCV · Flask · SQLite · LBPH Algorithm | [GitHub](https://github.com/ans108/Smart-Attendance-System) |
+| 04 | **Real-Time Weather App** — Responsive single-page weather app fetching live data via OpenWeatherMap REST API using async JavaScript Fetch API, deployed on GitHub Pages. | HTML5 · CSS3 · JavaScript · REST API · GitHub Pages | [Live Demo](https://ans108.github.io/weather/) · [GitHub](https://github.com/ans108/weather) |
+
+> Want to explore more projects, scripts, and open-source repositories? [View More Projects on GitHub →](https://github.com/ans108?tab=repositories)
 
 ---
 
-## 🎓 Education
+## 🎓 Education & Certification
 
-**ADP Computer Science** — Lahore Leads University (LLU)
-> 73+ Credits · DSA, OOP, DBMS, Web Engineering & Computer Networks
+- **ADP Computer Science** — Lahore Leads University (LLU Lahore) · *Jan 2024 – 2026 · 73+ Credit Hours*
+- **Full Stack Developer Certification** — *HTML5, CSS3, JS, React, Node.js, DB Integration*
+- **Intermediate – ICS** — *Maths, CS, Statistics · 2022 – 2024*
+- **Matric (Science)** — *Govt. Institute · 2011 – 2021*
 
 ---
 
 ## 💼 Experience
 
-| Role | Company | Duration |
-|------|---------|----------|
-| Data Operator | Impex | Apr 2023 – Jan 2026 |
-| SMT Machine Operator | Impex | Apr 2023 – Jan 2026 |
-| Call Center Agent | Sybrid | Jul 2022 – Mar 2023 |
+| Role | Company | Duration | Location |
+|------|---------|----------|----------|
+| Electronics Sales Consultant | Al Mumtaz Electronics | Feb 2026 – Present | Lahore |
+| Data Operator | Impex | Apr 2023 – Jan 2026 | Lahore |
+| SMT Machine Operator | Impex | Apr 2023 – Jan 2026 | Lahore |
+| Call Center Agent | Sybrid | Jul 2022 – Mar 2023 | Lahore |
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Highlights
 
-- 🎉 **FYP Exhibition (June 2026)** — Presented Smart Attendance System at LLU Lahore
-- 🔗 **Open-Source Portfolio** — All 4 major projects publicly accessible on GitHub
-- 🚀 **Live Production Apps** — Deployed Weather App & Portfolio on GitHub Pages
-- 🏫 **LLU ADP CS — 73+ Credits** — Rigorous engineering curriculum
+- 🎉 **FYP Exhibition (June 2026)** — Presented Smart Attendance System at LLU Lahore, Department of Computer Science
+- 🏷️ **PakPrice — Live at Scale** — Architected a production price-comparison platform tracking 56,135+ products & 60,390+ offers across 5 Pakistani stores with Upstash Redis caching, nightly CI scraping, and Gemini AI entity matching
+- 🚀 **Live Production Deployments** — Shipped PakPrice, QuickBite (MERN), Real-Time Weather App, and Portfolio across Vercel & GitHub Pages with automated CI/CD workflows
+- 🏫 **LLU ADP CS — 73+ Credits** — Rigorous engineering curriculum covering DSA, OOP, DBMS, Web Engineering & Computer Networks
 
 ---
 
@@ -135,7 +145,7 @@ start index.html
 
 **Built by Ans Shahid**
 
-*Python Developer · Computer Vision · Full Stack*
+*Full-Stack Engineer · Next.js & MERN · Python & AI*
 
 © 2026 Ans Shahid — Lahore, Pakistan
 
